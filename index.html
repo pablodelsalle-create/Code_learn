@@ -6,94 +6,148 @@
         <title>Carnet de bord</title>   <!-- Titre de la page affiché dans l'onglet du navigateur -->
     </head> <!-- Fin de l'en-tête du document -->
     <body> <!-- Début du corps du document -->
-        <h1>Ma sortie en mer</h1> <!-- Titre principal de la page -->
-        <p>Depart à 9 h, vent de nord_ouest.</p> <!-- Paragraphe décrivant le départ et les conditions météorologiques -->
-        <p>Direction : Est (cap 90°), vitesse : 5 nœuds.</p> <!-- Paragraphe décrivant la direction et la vitesse -->
-        <p>Changement de cap à 11 h, vent de sud_est.</p> <!-- Paragraphe décrivant un changement de cap et les conditions météorologiques -->
-        <p>Retour à 15 h.</p> <!-- Paragraphe décrivant le retour -->
-        <h2>Résumé de la sortie</h2> <!-- Sous-titre pour le résumé de la sortie -->
-        <ul> <!-- Début d'une liste non ordonnée -->
-            <li>Durée totale : 6 heures</li> <!-- Élément de liste décrivant la durée totale -->
-            <li>Distance parcourue : 30 milles nautiques</li> <!-- Élément de liste décrivant la distance parcourue -->
-            <li>Conditions météorologiques : vent variable, mer calme</li> <!-- Élément de liste décrivant les conditions météorologiques -->
-        </ul> <!-- Fin de la liste non ordonnée -->
-        <!-- Ajout d'un tableau pour le relevé météo de la sortie avec heure, vent, houle et cap. Avec caption, thead et scope -->
-        <h2>Relevé météo</h2> <!-- Sous-titre pour le relevé météo -->
-        <table border="1"> <!-- Début du tableau avec encadré -->
-            <caption><strong>Relevé météo de la sortie</strong></caption> <!-- Légende du tableau en gras-->
-            <thead> <!-- Début de l'en-tête du tableau -->
-                <tr> <!-- Début d'une ligne d'en-tête -->
-                    <th scope="col">Heure</th> <!-- Cellule d'en-tête pour l'heure --> <!-- scope sert pour un lecteur d'écran à savoir que c'est une cellule d'en-tête pour une colonne -->
-                    <th scope="col">Vent</th> <!-- Cellule d'en-tête pour le vent -->
-                    <th scope="col">Houle</th> <!-- Cellule d'en-tête pour la houle -->
-                    <th scope="col">Cap</th> <!-- Cellule d'en-tête pour le cap -->
-                </tr> <!-- Fin de la ligne d'en-tête -->
-            </thead> <!-- Fin de l'en-tête du tableau -->
-            <tbody> <!-- Début du corps du tableau -->
-                <tr> <!-- Début d'une ligne de données -->
-                    <td>9 h</td> <!-- Cellule de données pour l'heure -->
-                    <td>Nord-ouest, 15 nœuds</td> <!-- Cellule de données pour le vent -->
-                    <td>1 mètre, 5 secondes</td> <!-- Cellule de données pour la houle -->
-                    <td>90°</td> <!-- Cellule de données pour le cap -->
-                </tr> <!-- Fin de la ligne de données -->
-                <tr>
-                    <td>11 h</td>
-                    <td>Sud-est, 10 nœuds</td>
-                    <td>0,5 mètre, 6 secondes</td>
-                    <td>120°</td>
-                </tr>
-                <tr>
-                    <td>13 h</td>
-                    <td>Sud, 8 nœuds</td>
-                    <td>0,3 mètre, 7 secondes</td>
-                    <td>150°</td>
-                </tr>
-                <tr>
-                    <td>15 h</td>
-                    <td>Sud-ouest, 12 nœuds</td>
-                    <td>0,8 mètre, 5 secondes</td>
-                    <td>180°</td>
-                </tr>
-            </tbody> <!-- Fin du corps du tableau -->
-        </table> <!-- Fin du tableau -->
-        <h2>Commentaires</h2> <!-- Sous-titre pour les commentaires -->
-        <p>Sortie agréable malgré le vent changeant. Bonne visibilité et mer calme.</p> <!-- Paragraphe décrivant les commentaires sur la sortie -->
-        <h2>Photos</h2> <!-- Sous-titre pour les photos avec titre visible et texte alternatif pour l'accessibilité -->
-        <figure> <!-- Début de la figure pour la première photo -->
-            <img src="img/photo1.jpg" alt="Photo de la sortie en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
-            <figcaption><i>La sortie en mer</i></figcaption> <!-- Légende de la photo -->
-        </figure> <!-- Fin de la figure pour la première photo -->
-        <figure> <!-- Début de la figure pour la deuxième photo -->
-            <img src="img/photo2.jpg" alt="Photo du bateau en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
-            <figcaption><i>Le bateau naviguant au large</i></figcaption> <!-- Légende de la photo -->
-        </figure> <!-- Fin de la figure pour la deuxième photo -->
-        <figure> <!-- Début de la figure pour la troisième photo -->
-            <img src="img/photo3.jpg" alt="Photo du coucher de soleil en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
-            <figcaption><i>Coucher de soleil sur l'océan</i></figcaption> <!-- Légende de la photo -->
-        </figure> <!-- Fin de la figure pour la troisième photo -->
-        <h2>Inspection</h2>
-        <p>Vérification de l'équipement avant le départ et après le retour.</p> <!-- Paragraphe décrivant l'inspection de l'équipement -->
-        <p>État du bateau : bon, aucun dommage constaté.</p> <!-- Paragraphe décrivant l'état du bateau -->
-        <p>État des voiles : bon, aucune déchirure ou usure excessive.</p> <!-- Paragraphe décrivant l'état des voiles -->
-        <p>État du moteur : bon, fonctionne correctement.</p> <!-- Paragraphe décrivant l'état du moteur -->
-        <p>État des instruments de navigation : bon, tous les instruments fonctionnent correctement.</p> <!-- Paragraphe décrivant l'état des instruments de navigation -->
-        <p>État du matériel à bord : bon, tous les équipements sont en état de marche.</p> <!-- Paragraphe décrivant l'état du matériel à bord -->
-        <p>Niveau des réservoirs :</p> <!-- Paragraphe décrivant le niveau des réservoirs -->
-        <ul> <!-- Début d'une liste non ordonnée pour les niveaux des réservoirs -->
-            <li>Carburant : 70%</li> <!-- Élément de liste décrivant le niveau de carburant -->
-            <li>Eau douce : 100%</li> <!-- Élément de liste décrivant le niveau d'eau douce -->
-            <li>Eaux usées : 20%</li> <!-- Élément de liste décrivant le niveau des eaux usées -->
-        </ul> <!-- Fin de la liste non ordonnée -->    </body> <!-- Fin du corps du document -->
-        <h2>Contact au port</h2> <!-- Sous-titre pour les informations de contact au port -->
-        <p>Horaires d'ouverture du port : 8 h - 20 h</p> <!-- Paragraphe décrivant les horaires d'ouverture du port -->
-        <p>Numéro de téléphone du port : +33 1 23 45 67 89</p> <!-- Paragraphe décrivant le numéro de téléphone du port -->
-        <p>Adresse e-mail du port :
-            port@example.com </p> <!-- Paragraphe décrivant l'adresse e-mail du port -->
-        <p>Site web du port : <a href="https://www.port-example.com">www.port-example.com</a></p> <!-- Paragraphe décrivant le site web du port -->
-        <p>Autres liens :</p>
-        <ul>
-            <li><a href="https://www.port-example.com/informations">Informations pratiques</a></li>
-            <li><a href="https://www.port-example.com/services">Services disponibles</a></li>
-        </ul>
-
+        <!-- En-tête de la page -->
+        <header> <!-- Début de l'en-tête de la page -->
+            <h1>Carnet de bord</h1> <!-- Titre principal de la page -->
+            <p>Sortie en mer du 15 juin 2026</p> <!-- Paragraphe décrivant la date de la sortie en mer -->
+            <!-- Navigation principale -->
+            <nav> <!-- Début de la navigation principale -->
+                <ul> <!-- Début d'une liste non ordonnée pour les liens de navigation -->
+                    <li><a href="index.html">Accueil</a></li> <!-- Lien vers la page d'accueil -->
+                    <li><a href="sorties.html">Sorties</a></li> <!-- Lien vers la page des sorties -->
+                    <li><a href="contact.html">Contact</a></li> <!-- Lien vers la page de contact -->
+                </ul> <!-- Fin de la liste non ordonnée pour les liens de navigation -->
+            </nav> <!-- Fin de la navigation principale -->
+        </header> <!-- Fin de l'en-tête de la page -->
+        <!-- Contenu principal de la page -->
+        <main> <!-- Début du contenu principal de la page -->
+            <!-- Sommaire avec ancres -->
+             <nav aria-label="Sommaire de la page"> <!-- Début de la navigation pour le sommaire avec un label pour l'accessibilité -->
+                <h2>Sommaire</h2> <!-- Titre du sommaire -->
+                <ul> <!-- Début d'une liste non ordonnée pour les liens du sommaire -->
+                    <li><a href="#sortie">Sortie en mer</a></li> <!-- Lien vers la section "Sortie en mer" -->
+                    <li><a href="#resume">Résumé de la sortie</a></li> <!-- Lien vers la section "Résumé de la sortie" -->
+                    <li><a href="#releve-meteo">Relevé météo</a></li> <!-- Lien vers la section "Relevé météo" -->
+                    <li><a href="#commentaires">Commentaires</a></li> <!-- Lien vers la section "Commentaires" -->
+                    <li><a href="#photos">Photos</a></li> <!-- Lien vers la section "Photos" -->
+                    <li><a href="#inspection">Inspection</a></li> <!-- Lien vers la section "Inspection" -->
+                    <li><a href="#contact-port">Contact au port</a></li> <!-- Lien vers la section "Contact au port" -->
+                </ul> <!-- Fin de la liste non ordonnée pour les liens du sommaire -->
+            </nav> <!-- Fin de la navigation pour le sommaire -->
+            <!-- Article principal -->
+            <article>
+                <header>
+                    <h1>Sortie en mer du 15 juin 2026</h1> <!-- Titre de l'article -->
+                    <p>Publié le <time datetime="2026-06-15">15 juin 2026</time></p> <!-- Paragraphe indiquant la date de publication avec un élément time pour la date -->
+                </header>
+                <section id="sortie"> <!-- Début de la section "Sortie en mer" avec un identifiant pour l'ancre -->    
+                    <h2>Ma sortie en mer</h2> <!-- Titre principal de la page -->
+                    <p>Depart à 9 h, vent de nord_ouest.</p> <!-- Paragraphe décrivant le départ et les conditions météorologiques -->
+                    <p>Direction : Est (cap 90°), vitesse : 5 nœuds.</p> <!-- Paragraphe décrivant la direction et la vitesse -->
+                    <p>Changement de cap à 11 h, vent de sud_est.</p> <!-- Paragraphe décrivant un changement de cap et les conditions météorologiques -->
+                    <p>Retour à 15 h.</p> <!-- Paragraphe décrivant le retour -->
+                </section>
+                <section id="resume"> <!-- Début de la section "Résumé de la sortie" avec un identifiant pour l'ancre -->
+                    <h2>Résumé de la sortie</h2> <!-- Sous-titre pour le résumé de la sortie -->
+                    <ul> <!-- Début d'une liste non ordonnée -->
+                        <li>Durée totale : 6 heures</li> <!-- Élément de liste décrivant la durée totale -->
+                        <li>Distance parcourue : 30 milles nautiques</li> <!-- Élément de liste décrivant la distance parcourue -->
+                        <li>Conditions météorologiques : vent variable, mer calme</li> <!-- Élément de liste décrivant les conditions météorologiques -->
+                    </ul> <!-- Fin de la liste non ordonnée -->
+                </section>
+                <!-- Ajout d'un tableau pour le relevé météo de la sortie avec heure, vent, houle et cap. Avec caption, thead et scope -->
+                <section id="releve-meteo"> <!-- Début de la section "Relevé météo" avec un identifiant pour l'ancre -->
+                    <h2>Relevé météo</h2> <!-- Sous-titre pour le relevé météo -->
+                    <table border="1"> <!-- Début du tableau avec encadré -->
+                        <caption><strong>Relevé météo de la sortie</strong></caption> <!-- Légende du tableau en gras-->
+                        <thead> <!-- Début de l'en-tête du tableau -->
+                            <tr> <!-- Début d'une ligne d'en-tête -->
+                                <th scope="col">Heure</th> <!-- Cellule d'en-tête pour l'heure --> <!-- scope sert pour un lecteur d'écran à savoir que c'est une cellule d'en-tête pour une colonne -->
+                                <th scope="col">Vent</th> <!-- Cellule d'en-tête pour le vent -->
+                                <th scope="col">Houle</th> <!-- Cellule d'en-tête pour la houle -->
+                                <th scope="col">Cap</th> <!-- Cellule d'en-tête pour le cap -->
+                            </tr> <!-- Fin de la ligne d'en-tête -->
+                        </thead> <!-- Fin de l'en-tête du tableau -->
+                        <tbody> <!-- Début du corps du tableau -->
+                            <tr> <!-- Début d'une ligne de données -->
+                                <td>9 h</td> <!-- Cellule de données pour l'heure -->
+                                <td>Nord-ouest, 15 nœuds</td> <!-- Cellule de données pour le vent -->
+                                <td>1 mètre, 5 secondes</td> <!-- Cellule de données pour la houle -->
+                                <td>90°</td> <!-- Cellule de données pour le cap -->
+                            </tr> <!-- Fin de la ligne de données -->
+                            <tr>
+                                <td>11 h</td>
+                                <td>Sud-est, 10 nœuds</td>
+                                <td>0,5 mètre, 6 secondes</td>
+                                <td>120°</td>
+                            </tr>
+                            <tr>
+                                <td>13 h</td>
+                                <td>Sud, 8 nœuds</td>
+                                <td>0,3 mètre, 7 secondes</td>
+                                <td>150°</td>
+                            </tr>
+                            <tr>
+                                <td>15 h</td>
+                                <td>Sud-ouest, 12 nœuds</td>
+                                <td>0,8 mètre, 5 secondes</td>
+                                <td>180°</td>
+                            </tr>
+                        </tbody> <!-- Fin du corps du tableau -->
+                    </table> <!-- Fin du tableau -->
+                </section>
+                <section id="commentaires"> <!-- Début de la section "Commentaires" avec un identifiant pour l'ancre -->
+                    <h2>Commentaires</h2> <!-- Sous-titre pour les commentaires -->
+                    <p>Sortie agréable malgré le vent changeant. Bonne visibilité et mer calme.</p> <!-- Paragraphe décrivant les commentaires sur la sortie -->
+                </section>
+                <section id="photos"> <!-- Début de la section "Photos" avec un identifiant pour l'ancre -->
+                    <h2>Photos</h2> <!-- Sous-titre pour les photos avec titre visible et texte alternatif pour l'accessibilité -->
+                    <figure> <!-- Début de la figure pour la première photo -->
+                        <img src="img/photo1.jpg" alt="Photo de la sortie en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
+                        <figcaption><i>La sortie en mer</i></figcaption> <!-- Légende de la photo -->
+                    </figure> <!-- Fin de la figure pour la première photo -->
+                    <figure> <!-- Début de la figure pour la deuxième photo -->
+                        <img src="img/photo2.jpg" alt="Photo du bateau en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
+                        <figcaption><i>Le bateau naviguant au large</i></figcaption> <!-- Légende de la photo -->
+                    </figure> <!-- Fin de la figure pour la deuxième photo -->
+                    <figure> <!-- Début de la figure pour la troisième photo -->
+                        <img src="img/photo3.jpg" alt="Photo du coucher de soleil en mer" width="600"> <!-- Image avec texte alternatif et largeur définie -->
+                        <figcaption><i>Coucher de soleil sur l'océan</i></figcaption> <!-- Légende de la photo -->
+                    </figure> <!-- Fin de la figure pour la troisième photo -->
+                </section>
+                <section id="inspection">
+                    <h2>Inspection</h2>
+                    <p>Vérification de l'équipement avant le départ et après le retour.</p> <!-- Paragraphe décrivant l'inspection de l'équipement -->
+                    <p>État du bateau : bon, aucun dommage constaté.</p> <!-- Paragraphe décrivant l'état du bateau -->
+                    <p>État des voiles : bon, aucune déchirure ou usure excessive.</p> <!-- Paragraphe décrivant l'état des voiles -->
+                    <p>État du moteur : bon, fonctionne correctement.</p> <!-- Paragraphe décrivant l'état du moteur -->
+                    <p>État des instruments de navigation : bon, tous les instruments fonctionnent correctement.</p> <!-- Paragraphe décrivant l'état des instruments de navigation -->
+                    <p>État du matériel à bord : bon, tous les équipements sont en état de marche.</p> <!-- Paragraphe décrivant l'état du matériel à bord -->
+                    <p>Niveau des réservoirs :</p> <!-- Paragraphe décrivant le niveau des réservoirs -->
+                    <ul> <!-- Début d'une liste non ordonnée pour les niveaux des réservoirs -->
+                        <li>Carburant : 70%</li> <!-- Élément de liste décrivant le niveau de carburant -->
+                        <li>Eau douce : 100%</li> <!-- Élément de liste décrivant le niveau d'eau douce -->
+                    <li>Eaux usées : 20%</li> <!-- Élément de liste décrivant le niveau des eaux usées -->
+                    </ul> <!-- Fin de la liste non ordonnée -->
+                </section> <!-- Fin de la section d'inspection -->
+                <section id="contact">
+                    <h2>Contact au port</h2> <!-- Sous-titre pour les informations de contact au port -->
+                    <p>Horaires d'ouverture du port : 8 h - 20 h</p> <!-- Paragraphe décrivant les horaires d'ouverture du port -->
+                    <p>Numéro de téléphone du port : +33 1 23 45 67 89</p> <!-- Paragraphe décrivant le numéro de téléphone du port -->
+                    <p>Adresse e-mail du port :
+                        port@example.com </p> <!-- Paragraphe décrivant l'adresse e-mail du port -->
+                    <p>Site web du port : <a href="https://www.port-example.com">www.port-example.com</a></p> <!-- Paragraphe décrivant le site web du port -->
+                    <p>Autres liens :</p>
+                    <ul>
+                        <li><a href="https://www.port-example.com/informations">Informations pratiques</a></li>
+                        <li><a href="https://www.port-example.com/services">Services disponibles</a></li>
+                    </ul>
+                </section>
+            </article> <!-- Fin de l'article principal -->
+        </main> <!-- Fin du contenu principal de la page -->
+        <!-- Pied de page -->
+        <footer> <!-- Début du pied de page -->
+            <p>&copy; 2026 Carnet de bord. Tous droits réservés.</p> <!-- Paragraphe indiquant les droits d'auteur -->
+        </footer> <!-- Fin du pied de page -->
+    </body> <!-- Fin du corps du document -->         
 </html> <!-- Fin du document HTML -->
