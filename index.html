@@ -19,6 +19,45 @@
         </ul> <!-- Fin de la liste non ordonnée -->
         <h2>Commentaires</h2> <!-- Sous-titre pour les commentaires -->
         <p>Sortie agréable malgré le vent changeant. Bonne visibilité et mer calme.</p> <!-- Paragraphe décrivant les commentaires sur la sortie -->
+        <!-- Ajout d'un tableau pour le relevé météo de la sortie avec heure, vent, houle et cap. Avec caption, thead et scope -->
+        <h2>Relevé météo</h2> <!-- Sous-titre pour le relevé météo -->
+        <table border="1"> <!-- Début du tableau avec encadré -->
+            <caption><strong>Relevé météo de la sortie</strong></caption> <!-- Légende du tableau en gras-->
+            <thead> <!-- Début de l'en-tête du tableau -->
+                <tr> <!-- Début d'une ligne d'en-tête -->
+                    <th scope="col">Heure</th> <!-- Cellule d'en-tête pour l'heure --> <!-- scope sert pour un lecteur d'écran à savoir que c'est une cellule d'en-tête pour une colonne -->
+                    <th scope="col">Vent</th> <!-- Cellule d'en-tête pour le vent -->
+                    <th scope="col">Houle</th> <!-- Cellule d'en-tête pour la houle -->
+                    <th scope="col">Cap</th> <!-- Cellule d'en-tête pour le cap -->
+                </tr> <!-- Fin de la ligne d'en-tête -->
+            </thead> <!-- Fin de l'en-tête du tableau -->
+            <tbody> <!-- Début du corps du tableau -->
+                <tr> <!-- Début d'une ligne de données -->
+                    <td>9 h</td> <!-- Cellule de données pour l'heure -->
+                    <td>Nord-ouest, 15 nœuds</td> <!-- Cellule de données pour le vent -->
+                    <td>1 mètre, 5 secondes</td> <!-- Cellule de données pour la houle -->
+                    <td>90°</td> <!-- Cellule de données pour le cap -->
+                </tr> <!-- Fin de la ligne de données -->
+                <tr>
+                    <td>11 h</td>
+                    <td>Sud-est, 10 nœuds</td>
+                    <td>0,5 mètre, 6 secondes</td>
+                    <td>120°</td>
+                </tr>
+                <tr>
+                    <td>13 h</td>
+                    <td>Sud, 8 nœuds</td>
+                    <td>0,3 mètre, 7 secondes</td>
+                    <td>150°</td>
+                </tr>
+                <tr>
+                    <td>15 h</td>
+                    <td>Sud-ouest, 12 nœuds</td>
+                    <td>0,8 mètre, 5 secondes</td>
+                    <td>180°</td>
+                </tr>
+            </tbody> <!-- Fin du corps du tableau -->
+        </table> <!-- Fin du tableau -->
         <h2>Inspection</h2>
         <p>Vérification de l'équipement avant le départ et après le retour.</p> <!-- Paragraphe décrivant l'inspection de l'équipement -->
         <p>État du bateau : bon, aucun dommage constaté.</p> <!-- Paragraphe décrivant l'état du bateau -->
