@@ -1,0 +1,5 @@
+:root { --encre: #12303f; --fond: #e8f4f8; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--encre); }
+.planche { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); }
+.fiche { background: white; padding: 1rem; border-radius: 6px; }
