@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="style.css">
     <title>Planches marines</title>
 </head>
+
 <body>
     <header>
         <h1>Planches marines</h1>
@@ -21,6 +22,11 @@
             <li><a href="#mollusques">Mollusques</a></li>
             <li><a href="#anemones">Anémones</a></li>
         </ul>
+        <div class="theme-switcher" aria-label="Choisir une ambiance">
+            <button type="button" data-set-theme="default">Défaut</button>
+            <button type="button" data-set-theme="nuit">Nuit</button>
+            <button type="button" data-set-theme="corail">Corail</button>
+        </div>
     </header>
 
     <main>
@@ -47,7 +53,7 @@
             <article class="fiche" id="mammiferes">
                 <h2>Grand dauphin</h2>
                 <p class="nom-latin">Tursiops truncatus</p>
-                <p>Très présent dans le canal entre Minorque et Majorque. Il nage souvent en petits groupes et vient volontiers jouer dans l'étrave des voiliers en navigation.</p>
+                <p class="description">Très présent dans le canal entre Minorque et Majorque. Il nage souvent en petits groupes et vient volontiers jouer dans l'étrave des voiliers en navigation.</p>
                 <figure>
                     <img src="img/dauphin.JPG" alt="Photo d'un dauphin" width="600">
                     <figcaption><i>Deux grand dauphin accompagnant le bateau au large</i></figcaption>
@@ -82,7 +88,7 @@
                     </div>
                 </dl>
             </article>
-            <article class="fiche" id="coraux">
+            <article class="fiche vedette" id="coraux">
                 <h2>Corail rouge</h2>
                 <p class="nom-latin">Corallium rubrum</p>
                 <p class="description">Espèce à croissance très lente qui pousse à l'abri de la lumière directe, sous les surplombs rocheux et dans les grottes des criques escarpées de la Serra de Tramuntana. Son squelette calcaire d'un rouge profond en fait l'un des joyaux les plus protégés de Méditerranée.</p>
@@ -141,5 +147,31 @@
             </article>
         </section>
     </main>
+    
+    <script>
+        const boutons = document.querySelectorAll('[data-set-theme]');
+        const racine = document.documentElement;
+
+        function appliquerTheme(theme) {
+            racine.dataset.theme = theme;
+            localStorage.setItem('theme-planches', theme);
+
+            // Met en surbrillance le bouton du thème actif
+            boutons.forEach((btn) => {
+                btn.classList.toggle('actif', btn.dataset.setTheme === theme);
+            });
+        }
+
+        // Au chargement : récupère le thème sauvegardé (ou celui déjà dans le HTML)
+        const themeSauvegarde = localStorage.getItem('theme-planches') || racine.dataset.theme || 'default';
+        appliquerTheme(themeSauvegarde);
+
+        // Au clic sur un bouton : applique et sauvegarde le nouveau thème
+        boutons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                appliquerTheme(btn.dataset.setTheme);
+            });
+        });
+    </script>
 </body>
 </html>
