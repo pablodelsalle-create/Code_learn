@@ -89,17 +89,61 @@ a:hover {
     background: var(--surface);
     padding: 1rem;
     border-radius: 6px;
+    /* Flexbox sur le parent (.fiche) en mode colonne */
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem; /* Gère l'espacement entre tous les éléments de la carte */
+}
+
+/* On annule les marges par défaut des balises pour laisser le "gap" travailler */
+.fiche h2,
+.fiche p,
+.fiche dl {
+    margin: 0;
+}
+
+.nom-latin {
+    font-style: italic;
+    color: var(--encre-douce);
+    font-size: var(--taille-xs);
+    margin-top: -0.5rem; /* Rapproche légèrement le nom latin du titre h2 */
 }
 
 figure {
     margin: 0;
 }
 
+/* Pour que les images aient toutes la même hauteur proprement */
 img {
     max-width: 100%;
-    height: auto;
+    height: 180px;
+    width: 100%;
+    object-fit: cover; /* Recadre l'image sans la déformer */
     display: block;
     border-radius: 4px;
+}
+
+/* Flexbox aussi sur .meta pour aligner Taille et Profondeur côte à côte */
+.meta {
+    margin-top: auto; /* L'astuce magique : pousse ce bloc tout en bas de la fiche */
+    padding-top: 0.75rem;
+    border-top: 1px solid color-mix(in srgb, var(--encre) 15%, transparent);
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--taille-xs);
+}
+
+.meta dt {
+    color: var(--encre-douce);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.meta dd {
+    margin: 0;
+    font-weight: 600;
+    color: var(--encre);
 }
 
 figcaption {
