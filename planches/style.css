@@ -1,5 +1,109 @@
-:root { --encre: #12303f; --fond: #e8f4f8; } /* Définition des variables CSS pour les couleurs de fond et d'encre */
-* { box-sizing: border-box; } /* Application du modèle de boîte border-box à tous les éléments pour inclure le padding et la bordure dans la largeur et la hauteur */
-body { margin: 0; background: var(--fond); color: var(--encre); } /* Suppression des marges par défaut du corps et application des couleurs de fond et de texte définies par les variables CSS */
-.planche { display: grid; gap: 1rem; grid-template-columns: repeat(3, 1fr); } /* Définition d'une grille pour les éléments avec la classe "planche", avec un espacement de 1rem entre les éléments et trois colonnes de largeur égale */
-.fiche { background: white; padding: 1rem; border-radius: 6px; } /* Style pour les éléments avec la classe "fiche", avec un fond blanc, un padding de 1rem et des coins arrondis de 6px */
+:root {
+    /* --- Couleurs --- */
+    --encre: #12303f;       /* Texte principal (bleu abysse) */
+    --encre-douce: #4a6b7c; /* Texte secondaire, légendes */
+    --fond: #e8f4f8;        /* Fond de page (écume très pâle) */
+    --surface: #ffffff;     /* Fond des cartes (.fiche) */
+    --accent: #0f7a8a;      /* Liens, détails, survols (sarcelle) */
+
+    /* --- Polices --- */
+    --police-titre: 'Playfair Display', Georgia, serif;
+    --police-texte: 'Source Sans 3', system-ui, sans-serif;
+
+    /* --- Échelle de tailles --- */
+    --taille-xs: 0.875rem;  /* 14px : légendes */
+    --taille-base: 1rem;    /* 16px : texte courant */
+    --taille-h2: 1.5rem;    /* 24px : titres des fiches */
+    --taille-h1: 2.5rem;    /* 40px : titre principal */
+
+    /* --- Interlignage --- */
+    --interligne-texte: 1.6;
+    --interligne-titre: 1.2;
+}
+
+/* Thème Nuit / Fonds marins */
+[data-theme="nuit"] {
+    --encre: #f0f7fa;
+    --encre-douce: #a3c1d1;
+    --fond: #0b1921;
+    --surface: #142a36;
+    --accent: #4ecdc4;
+}
+
+/* Thème Sable & Corail */
+[data-theme="corail"] {
+    --encre: #2b2420;
+    --encre-douce: #6e5f56;
+    --fond: #f7efe6;
+    --surface: #fffbf7;
+    --accent: #d95d39;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem;
+    background: var(--fond);
+    color: var(--encre);
+    font-family: var(--police-texte);
+    font-size: var(--taille-base);
+    line-height: var(--interligne-texte);
+}
+
+h1, h2 {
+    font-family: var(--police-titre);
+    line-height: var(--interligne-titre);
+    margin-top: 0;
+}
+
+h1 {
+    font-size: var(--taille-h1);
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: var(--taille-h2);
+    color: var(--accent);
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.planche {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.fiche {
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+figure {
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+figcaption {
+    font-size: var(--taille-xs);
+    color: var(--encre-douce);
+    margin-top: 0.5rem;
+}
